@@ -21,12 +21,24 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.clairemgt.artlinker"
+      "package": "com.clairemgt.artlinker",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCn3jNy8Tt2SZ6diCtvZ3qlZ9ylyhaXpxk"
+        }
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "ArtLinker utilise votre position pour afficher les artothèques et les œuvres disponibles près de chez vous."
+        }
+      ],
       [
         "expo-font",
         {
