@@ -4,6 +4,12 @@ Application mobile **ArtLinker**, une artothèque dans la poche : localiser des 
 
 Ce dépôt contient uniquement l'application mobile (React Native / Expo). Elle consomme l'API REST du dépôt `artlinker-backend`, déployée sur `https://artlinker-backend.vercel.app`.
 
+## 🎬 Démonstration
+
+[![Démonstration de l'application ArtLinker](https://img.youtube.com/vi/uOQHqLj4jlE/maxresdefault.jpg)](https://www.youtube.com/watch?v=uOQHqLj4jlE)
+
+▶️ **[Voir la vidéo de présentation](https://www.youtube.com/watch?v=uOQHqLj4jlE)**
+
 ## Stack technique
 
 | Rôle | Techno |

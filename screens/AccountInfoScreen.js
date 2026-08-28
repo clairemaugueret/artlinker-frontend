@@ -14,7 +14,7 @@ import {
 import { fetchAddress } from "../components/FetchAddress";
 import * as ImagePicker from "expo-image-picker";
 import { globalStyles } from "../globalStyles";
-import FontAwesome from "react-native-vector-icons/FontAwesome";
+import { FontAwesome } from "@expo/vector-icons";
 import { useSelector, useDispatch } from "react-redux";
 import { loginAndUpdate } from "../reducers/user";
 import CustomModal from "../components/CustomModal";

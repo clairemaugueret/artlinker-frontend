@@ -16,7 +16,6 @@ import { loginAndUpdate, logout } from "../reducers/user";
 import { clearSubscription } from "../reducers/subscription";
 import { clearCart } from "../reducers/cart";
 import { fetchAddress } from "../components/FetchAddress";
-import { CardElement } from "@stripe/react-stripe-js";
 
 // Grabbed from emailregex.com
 const EMAIL_REGEX =

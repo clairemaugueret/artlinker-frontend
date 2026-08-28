@@ -16,8 +16,8 @@ import {
 import { useDispatch, useSelector } from "react-redux";
 import { addPosition } from "../reducers/user";
 import MapView, { Marker } from "react-native-maps";
-import FontAwesome from "react-native-vector-icons/FontAwesome";
-import MaterialCommunityIcons from "react-native-vector-icons/MaterialCommunityIcons";
+import { FontAwesome } from "@expo/vector-icons";
+import { MaterialCommunityIcons } from "@expo/vector-icons";
 import * as Location from "expo-location";
 import { current } from "@reduxjs/toolkit";
 import Carousel from "react-native-snap-carousel";

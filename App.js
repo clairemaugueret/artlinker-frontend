@@ -9,7 +9,7 @@ import { NavigationContainer } from "@react-navigation/native";
 import { useState, useEffect } from "react";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
-import FontAwesome from "react-native-vector-icons/FontAwesome";
+import { FontAwesome } from "@expo/vector-icons";
 import { TouchableOpacity, Image, Text, View } from "react-native";
 import AccountScreen from "./screens/AccountScreen";
 import AccountInfoScreen from "./screens/AccountInfoScreen";

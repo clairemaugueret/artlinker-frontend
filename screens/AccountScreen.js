@@ -14,7 +14,7 @@ import {
 } from "react-native";
 import { useSelector, useDispatch } from "react-redux";
 import { fetchAddress } from "../components/FetchAddress";
-import FontAwesome from "react-native-vector-icons/FontAwesome";
+import { FontAwesome } from "@expo/vector-icons";
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import {

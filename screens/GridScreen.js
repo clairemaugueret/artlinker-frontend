@@ -11,7 +11,7 @@ import {
   Image,
   FlatList,
 } from "react-native";
-import FontAwesome from "react-native-vector-icons/FontAwesome";
+import { FontAwesome } from "@expo/vector-icons";
 import { FormatDistance } from "../components/FormatDistance";
 import {
   Montserrat_300Light,
