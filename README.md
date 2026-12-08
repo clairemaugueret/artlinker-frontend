@@ -166,3 +166,9 @@ L'application est configurée pour EAS Update ([app.json](app.json)) : `runtimeV
 ## Équipe
 
 Projet final réalisé dans le cadre de la formation La Capsule — Claire, Fatoumata, Thomas et Raphaël.
+
+## Droits
+
+© 2025 Claire, Fatoumata, Thomas et Raphaël. Tous droits réservés.
+
+Le code est consultable à titre de démonstration. Toute copie, réutilisation ou redistribution nécessite l'accord de ses auteurs.
